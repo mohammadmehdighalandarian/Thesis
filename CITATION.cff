@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this code or dataset, please cite it as below."
+title: "Longest paths in odd-sized T-shaped grid graphs: exact dataset and linear-time algorithm"
+authors:
+  - family-names: Ghalandarian
+    given-names: Seyed Mohammad Mahdi
+    affiliation: Amirkabir University of Technology
+repository-code: "https://github.com/mohammadmehdighalandarian/Thesis"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-17"
+keywords:
+  - longest path
+  - Hamiltonian path
+  - grid graphs
+  - T-shaped grid graphs
+  - dataset
