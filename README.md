@@ -1,5 +1,7 @@
 # Longest paths in odd-sized T-shaped grid graphs
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25333996.svg)](https://doi.org/10.5281/zenodo.25333996)
+
 Code and data for the M.Sc. thesis "Longest Path in T-Shaped Rectangular Grid Graphs of Odd Size"
 (Amirkabir University of Technology, supervisor Prof. Alireza Bagheri).
 
@@ -44,4 +46,5 @@ The commands that rebuild the dataset are listed in `dataset/README.md`.
 ## Licence
 
 Code: MIT (`LICENSE`). Dataset in `dataset/`: CC BY 4.0 (`dataset/LICENSE`).
-If you use the code or data, please cite it as given in `CITATION.cff`.
+If you use the code or data, please cite it as given in `CITATION.cff`
+(archived on Zenodo: https://doi.org/10.5281/zenodo.25333996).

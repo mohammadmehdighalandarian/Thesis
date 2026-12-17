@@ -5,6 +5,7 @@ authors:
   - family-names: Ghalandarian
     given-names: Seyed Mohammad Mahdi
     affiliation: Amirkabir University of Technology
+doi: "10.5281/zenodo.25333996"
 repository-code: "https://github.com/mohammadmehdighalandarian/Thesis"
 license: MIT
 version: "1.0.0"
